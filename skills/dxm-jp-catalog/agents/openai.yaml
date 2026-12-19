@@ -1,0 +1,4 @@
+interface:
+  display_name: "店小秘日本站商品准备"
+  short_description: "核对1688商品与现有图片，整理日语资料并回读店小秘通用采集记录"
+  default_prompt: "请用 $dxm-jp-catalog 核对这款商品，整理日语资料和待确认项，交付内部审核包。"
